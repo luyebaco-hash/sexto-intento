@@ -1,0 +1,7 @@
+streamlit
+pandas
+PyMuPDF==1.22.3
+spacy==3.7.4
+nltk
+vaderSentiment
+numpy
